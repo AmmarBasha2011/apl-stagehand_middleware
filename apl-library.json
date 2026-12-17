@@ -1,0 +1,20 @@
+{
+  "name": "stagehand_middleware",
+  "package": "stagehand-middleware",
+  "version": "1.0.0",
+  "title": "مكتبة stagehand_middleware للغة APL",
+  "description": "مكتبة stagehand_middleware للغة APL. كلمات عربية للغة APL تلف حزمة stagehand_middleware.",
+  "entry": "stagehand_middleware_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "stagehand-middleware"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "stagehand_middleware"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-stagehand_middleware"
+}
