@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة stagehand_middleware للغة APL
 
 مكتبة stagehand_middleware للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `stagehand_middleware`.
